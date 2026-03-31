@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title> Otsikko </title>
+</head>
+
+<body>
+    <h1> Asuntokauppa. tuleekohan tää sivubranchiin </h1>
+
+    <div class = "ostaja">
+        <h2> Ostaja </h2>
+        <p> Nimi: {{ ostaja.nimi }} </p>
+        <p> Sähköposti: {{ ostaja.sahkoposti }} </p>
+    </div>
+
+    <div class = "myyja">
+        <h2> Myyjä </h2>
+        <p> Nimi: {{ myyja.nimi }} </p>
+        <p> Sähköposti: {{ myyja.sahkoposti }} </p>
+    </div>
+
+    <div class = "osio">
+        <h2> Asunnon hinta </h2>
+        {%if toimeksianto.pyyntihinta_eur and toimeksianto.pyyntihinta_eur is defined %}
+            <p> Asunnon pyyntihinta on {{ toimeksianto.pyyntihinta_eur}} </p>
+        {%else%}
+            <p> Asunnon pyyntihinta ei ole tiedossa </p>
+        {%endif%}
+        <ul>
+            {%for kohdetiedot in kohde%}
+                <li>{{kohdetiedot}}</li>
+            {%endfor%}
+        </ul>
+        <ul>
+        <li>Osoite: {{ kohde.osoite }}</li>
+        <li>Pinta-ala: {{ kohde.pinta_ala_m2 }}</li>
+        <li>Huoneet: {{ kohde.huoneet }}</li>
+        </ul>
+
+    </div>
+    
+</body>
+</html>
