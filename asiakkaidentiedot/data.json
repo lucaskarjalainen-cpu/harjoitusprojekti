@@ -1,0 +1,38 @@
+
+{
+  "template_data": {
+    "myyja": {
+      "nimi": "Matti Virtanen",
+      "henkilotunnus": "010180-123A",
+      "osoite": "Katajatie 12 A 4, 00270 Helsinki",
+      "puhelin": "+358401234567",
+      "sahkoposti": "matti.virtanen@example.com"
+    },
+    "valittaja": {
+      "nimi": "Laura Laine",
+      "titteli": "LKV, Kiinteistönvälittäjä",
+      "yritys": "KotiAvain Oy",
+      "y_tunnus": "1234567-8",
+      "osoite": "Mannerheimintie 45, 00100 Helsinki",
+      "puhelin": "+358509876543",
+      "sahkoposti": "laura.laine@kotiavain.fi"
+    },
+    "kohde": {
+      "tyyppi": "osakehuoneisto",
+      "osoite": "Katajatie 12 A 4, 00270 Helsinki",
+      "taloyhtio": "As Oy Helsingin Katajapiha",
+      "huoneiston_numero": "A4",
+      "osakenumerot": "1-250",
+      "pinta_ala_m2": 54.5,
+      "huoneet": "2h+k+kph+parveke",
+      "rakennusvuosi": 1998
+    },
+    "toimeksianto": {
+      "kohdeosoite": "Katajatie 12 A 4, 00270 Helsinki",
+      "pyyntihinta_eur": 289000,
+      "valityspalkkio_prosenttia": 3.2,
+      "sopimuksen_alku": "2026-03-31",
+      "sopimuksen_loppu": "2026-07-31"
+    }
+  }
+}
